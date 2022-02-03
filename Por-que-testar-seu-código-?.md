@@ -1,5 +1,3 @@
-# Por que testar seu código ?
-
 
 * Diminui ao máximo as chances de obter bugs.
 * Testes de regressão.
