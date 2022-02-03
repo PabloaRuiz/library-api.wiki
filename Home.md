@@ -102,5 +102,20 @@ Então se espera algo.
 (GIVEN) uma  nova promoção, (WHEN) ela for lançada oficialmente, (THEN) será enviada uma notificação a um determinado grupo.
 
 
+### ***Mockito***
+É uma estrutura de teste de código aberto Java lançada sob a licença MIT. Ela permite a criação de objetos duplos de teste(Mock objects) em testes unitários automatizados para fins de desenvolvimento orientado a testes (TDD).
+Ele permite que os desenvolvedores verifiquem o comportamento do sistema em teste sem estabelecer expectativas de antemão.
+Podemos adicionar o pacote do mockito via pom.xml, conforme exemplo. 
+```
+<dependency>
+    <groupId>org.mockito</groupId>
+    <artifactId>mockito-core</artifactId>
+    <version>3.1.0</version>
+    <scope>test</scope>
+</dependency>
+
+```
+
+
 
 
