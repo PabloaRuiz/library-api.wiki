@@ -1,4 +1,4 @@
-A Libary vai ser nossa API com o objetivo de fazer a gestão de uma biblioteca, iremos usar os conceitos de TDD, BDD e Rest para criação dessa API. 
+A Library vai ser nossa API com o objetivo de fazer a gestão de uma biblioteca, iremos usar os conceitos de TDD, BDD e Rest para criação dessa API. 
 Iremos utilizar o modelo de arquitetura MVC, que significa modelo, visualização e controle. Seguindo esse modelo de arquitetura conseguimos separar nosso projeto por responsabilidades sendo eles: 
 
 
